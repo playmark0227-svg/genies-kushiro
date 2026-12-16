@@ -11,20 +11,25 @@
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="genie’s（ジーニーズ）｜釧路・栄町のミックスバー">
   <meta property="og:description" content="釧路の夜に、寄り道を。ホームページからのご予約でビール1杯無料。">
-  <meta property="og:image" content="https://playmark0227-svg.github.io/genies-kushiro/assets/beer.webp">
+  <meta property="og:image" content="https://playmark0227-svg.github.io/genies-kushiro/assets/genies-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="Genie’sの青い照明と木のカウンター">
   <title>genie’s（ジーニーズ）｜釧路・栄町のミックスバー</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261216">
+  <script defer src="photos.js"></script>
   <script defer src="reservation.js"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">本文へ移動</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="wordmark" href="#top" aria-label="genie’s トップ"><span aria-hidden="true" class="spark">✦</span>genie’s<span class="brand-sub" lang="en">KUSHIRO</span></a>
+      <a class="wordmark" href="#top" aria-label="Genie’s トップ"><span aria-hidden="true" class="spark">✦</span>Genie’s<span class="brand-sub" lang="en">KUSHIRO</span></a>
       <nav class="site-nav" aria-label="メインナビゲーション">
-        <a href="#about">お店について</a>
+        <a href="#about">店内写真</a>
         <a href="#access">アクセス</a>
+        <a class="header-phone" href="tel:08089580707">080-8958-0707</a>
         <a class="header-book" href="#reservation">ご予約</a>
       </nav>
     </div>
@@ -33,20 +38,19 @@
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
       <picture class="hero-art">
-        <source media="(max-width: 680px)" srcset="assets/beer-mobile.webp">
-        <img src="assets/beer.webp" alt="" width="1440" height="960" fetchpriority="high">
+        <source media="(max-width: 680px)" srcset="assets/counter.webp" width="1108" height="1477">
+        <img src="assets/counter-wide.webp" alt="青い照明が灯るGenie’sのロングカウンター" width="1774" height="887" fetchpriority="high">
       </picture>
       <div class="wrap hero-inner">
         <p class="hero-location"><span></span>釧路・栄町のミックスバー</p>
         <h1 id="hero-title">釧路の夜に、<br>寄り道を。</h1>
-        <p class="hero-intro">飲んで、話して、ときどき歌って。<br>今夜は栄町の3階、ジーニーズへ。</p>
+        <p class="hero-intro">飲んで、話して、ときどき歌って。<br>今夜は栄町のジーニーズへ。</p>
         <div class="hero-actions">
           <a class="button button-gold" href="#reservation">予約する</a>
-          <a class="button button-line" href="#access">お店の場所</a>
+          <a class="button button-line" href="#about">店内を見る</a>
         </div>
-        <p class="hero-offer">HPからのご予約で <strong>ビール1杯無料</strong></p>
+        <p class="hero-hours">20:00〜　日曜定休</p>
       </div>
-      <span class="hero-credit">写真はイメージです</span>
     </section>
 
     <section class="promotion" aria-labelledby="promotion-title">
@@ -64,14 +68,28 @@
     </section>
 
     <section class="section wrap about" id="about" aria-labelledby="about-title">
-      <div class="about-photo">
-        <img src="assets/karaoke.webp" width="960" height="640" loading="lazy" alt="グラスとカラオケマイクのイメージ写真">
-        <span class="image-credit">写真はイメージです</span>
+      <div class="venue-photos">
+        <a class="photo" href="assets/counter.webp" aria-label="カウンター席の写真を拡大">
+          <img src="assets/counter.webp" width="1108" height="1477" loading="lazy" alt="青い照明と黒い椅子が並ぶ木のカウンター">
+          <span>カウンター席</span>
+        </a>
+        <a class="photo" href="assets/bottles.webp" aria-label="ボトル棚の写真を拡大">
+          <img src="assets/bottles.webp" width="1108" height="1477" loading="lazy" alt="カウンター越しのボトル棚とGenie’sの看板">
+          <span>ボトル棚</span>
+        </a>
+        <a class="photo" href="assets/box.webp" aria-label="BOX席の写真を拡大">
+          <img src="assets/box.webp" width="1108" height="1477" loading="lazy" alt="テーブルを囲む黒いソファのBOX席">
+          <span>BOX席</span>
+        </a>
+        <a class="photo" href="assets/karaoke-room.webp" aria-label="カラオケの写真を拡大">
+          <img src="assets/karaoke-room.webp" width="1108" height="1477" loading="lazy" alt="カラオケモニターとDAMスピーカーのある席">
+          <span>カラオケ</span>
+        </a>
       </div>
       <div class="about-copy">
         <p class="section-label" lang="en">ABOUT GENIE’S</p>
         <h2 id="about-title">一杯だけでも。<br>歌って帰る夜にも。</h2>
-        <p class="body-copy">モノクロを基調にした店内には、ロングカウンターとBOX席。カウンターで一杯、仲間とカラオケ。釧路・栄町で、その日の気分に合わせてお過ごしください。</p>
+        <p class="body-copy">ひとりでふらっと立ち寄るなら、足元に青い灯りがともるカウンターへ。仲間と一緒なら、BOX席でグラスを片手にカラオケをどうぞ。</p>
         <dl class="info-list">
           <div><dt>席タイプ</dt><dd>カウンター・BOX席</dd></div>
           <div><dt>カラオケ</dt><dd>DAM</dd></div>
@@ -86,6 +104,7 @@
         <div class="access-copy">
           <p class="section-label" lang="en">ACCESS</p>
           <h2 id="access-title">店舗情報・アクセス</h2>
+          <p class="directions">ビルの3階、青い看板と黒い扉が目印です。</p>
           <dl class="info-list address-list">
             <div><dt>店名</dt><dd>genie’s（ジーニーズ）</dd></div>
             <div><dt>住所</dt><dd>北海道釧路市栄町3丁目5番地<br>第17エーワンビル<span class="floor">3F</span></dd></div>
@@ -97,6 +116,10 @@
             <a class="text-link" href="https://www.instagram.com/genies0615/" target="_blank" rel="noopener noreferrer">Instagram</a>
           </div>
         </div>
+        <a class="photo entrance" href="assets/entrance.webp" aria-label="お店の入口の写真を拡大">
+          <img src="assets/entrance.webp" width="1108" height="1477" loading="lazy" alt="Genie’sの青い看板、黒い扉と青い玄関マット">
+          <span>お店の入口</span>
+        </a>
         <div class="access-art">
           <a href="https://www.google.com/maps/search/?api=1&amp;query=42.9836312%2C144.3873475" target="_blank" rel="noopener noreferrer" aria-label="genie’s の場所をGoogleマップで開く">
             <img src="assets/access-map.svg" width="640" height="400" loading="lazy" alt="釧路市栄町3丁目、genie’s 周辺の案内図">
@@ -153,15 +176,27 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <a class="wordmark" href="#top" aria-label="genie’s トップ"><span aria-hidden="true" class="spark">✦</span>genie’s</a>
+      <a class="wordmark" href="#top" aria-label="Genie’s トップ"><span aria-hidden="true" class="spark">✦</span>Genie’s</a>
       <p>北海道釧路市栄町3丁目5番地 第17エーワンビル3F</p>
       <small>© genie’s</small>
     </div>
   </footer>
 
-  <nav class="mobile-actions" aria-label="地図と予約">
-    <a class="button button-line" href="#access">店舗・地図</a>
+  <nav class="mobile-actions" aria-label="電話・地図・予約">
+    <a class="button button-line" href="tel:08089580707" aria-label="080-8958-0707 に電話する">電話</a>
+    <a class="button button-line" href="#access">地図</a>
     <a class="button button-gold" href="#reservation">予約する</a>
   </nav>
+  <dialog id="photo-viewer" aria-labelledby="photo-title">
+    <div class="viewer-bar">
+      <p id="photo-title" aria-live="polite"></p>
+      <form method="dialog"><button autofocus>閉じる</button></form>
+    </div>
+    <img alt="" width="1108" height="1477">
+    <div class="viewer-bar">
+      <button type="button" data-step="-1">前の写真</button>
+      <button type="button" data-step="1">次の写真</button>
+    </div>
+  </dialog>
 </body>
 </html>
