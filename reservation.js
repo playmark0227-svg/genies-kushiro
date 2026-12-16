@@ -11,6 +11,7 @@
   const time = form.elements.namedItem("time");
   const party = form.elements.namedItem("party");
   const name = form.elements.namedItem("name");
+  const seat = form.elements.namedItem("seat");
 
   if (!date || !time || !party || !name) return;
 
@@ -55,6 +56,15 @@
     clearResult();
   }
 
+  if (seat) {
+    document.querySelectorAll('[data-seat]').forEach(link => {
+      link.addEventListener('click', () => {
+        seat.value = link.dataset.seat;
+        handleEdit();
+      });
+    });
+  }
+
   form.addEventListener("focusin", updateValidity);
   form.addEventListener("input", handleEdit);
   form.addEventListener("change", handleEdit);
@@ -79,6 +89,7 @@
       `希望時間　${requestedTime}`,
       `人数　${party.valueAsNumber}名`,
       `お名前　${name.value.trim()}`,
+      ...(seat?.value ? [`お席の希望　${seat.value}`] : []),
       "",
       "ホームページ予約特典（ビール1杯無料）を希望します。",
       "空席のご確認をお願いいたします。",

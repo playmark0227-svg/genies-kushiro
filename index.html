@@ -17,9 +17,9 @@
   <meta property="og:image:alt" content="Genie’sの青い照明と木のカウンター">
   <title>genie’s（ジーニーズ）｜釧路・栄町のミックスバー</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="styles.css?v=20261216">
+  <link rel="stylesheet" href="styles.css?v=20261216b">
   <script defer src="photos.js"></script>
-  <script defer src="reservation.js"></script>
+  <script defer src="reservation.js?v=20261216b"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">本文へ移動</a>
@@ -27,7 +27,7 @@
     <div class="wrap header-inner">
       <a class="wordmark" href="#top" aria-label="Genie’s トップ"><span aria-hidden="true" class="spark">✦</span>Genie’s<span class="brand-sub" lang="en">KUSHIRO</span></a>
       <nav class="site-nav" aria-label="メインナビゲーション">
-        <a href="#about">店内写真</a>
+        <a href="#seats">お席のご案内</a>
         <a href="#access">アクセス</a>
         <a class="header-phone" href="tel:08089580707">080-8958-0707</a>
         <a class="header-book" href="#reservation">ご予約</a>
@@ -47,7 +47,7 @@
         <p class="hero-intro">飲んで、話して、ときどき歌って。<br>今夜は栄町のジーニーズへ。</p>
         <div class="hero-actions">
           <a class="button button-gold" href="#reservation">予約する</a>
-          <a class="button button-line" href="#about">店内を見る</a>
+          <a class="button button-line" href="#seats">カウンター席・BOX席</a>
         </div>
         <p class="hero-hours">20:00〜　日曜定休</p>
       </div>
@@ -67,37 +67,59 @@
       </div>
     </section>
 
-    <section class="section wrap about" id="about" aria-labelledby="about-title">
-      <div class="venue-photos">
-        <a class="photo" href="assets/counter.webp" aria-label="カウンター席の写真を拡大">
-          <img src="assets/counter.webp" width="1108" height="1477" loading="lazy" alt="青い照明と黒い椅子が並ぶ木のカウンター">
-          <span>カウンター席</span>
-        </a>
-        <a class="photo" href="assets/bottles.webp" aria-label="ボトル棚の写真を拡大">
-          <img src="assets/bottles.webp" width="1108" height="1477" loading="lazy" alt="カウンター越しのボトル棚とGenie’sの看板">
-          <span>ボトル棚</span>
-        </a>
-        <a class="photo" href="assets/box.webp" aria-label="BOX席の写真を拡大">
-          <img src="assets/box.webp" width="1108" height="1477" loading="lazy" alt="テーブルを囲む黒いソファのBOX席">
-          <span>BOX席</span>
-        </a>
-        <a class="photo" href="assets/karaoke-room.webp" aria-label="カラオケの写真を拡大">
-          <img src="assets/karaoke-room.webp" width="1108" height="1477" loading="lazy" alt="カラオケモニターとDAMスピーカーのある席">
-          <span>カラオケ</span>
-        </a>
-      </div>
-      <div class="about-copy">
-        <p class="section-label" lang="en">ABOUT GENIE’S</p>
-        <h2 id="about-title">一杯だけでも。<br>歌って帰る夜にも。</h2>
-        <p class="body-copy">ひとりでふらっと立ち寄るなら、足元に青い灯りがともるカウンターへ。仲間と一緒なら、BOX席でグラスを片手にカラオケをどうぞ。</p>
-        <dl class="info-list">
-          <div><dt>席タイプ</dt><dd>カウンター・BOX席</dd></div>
-          <div><dt>カラオケ</dt><dd>DAM</dd></div>
-          <div><dt>料金のご案内</dt><dd>チャームチャージ制・飲み放題あり（120分〜）</dd></div>
-        </dl>
-        <p class="small-note">料金・飲み放題の詳細は店舗へお問い合わせください。</p>
-      </div>
-    </section>
+    <div class="section wrap" id="about">
+      <section id="seats" aria-labelledby="seats-title">
+        <p class="section-label" lang="en">SEATING</p>
+        <h2 id="seats-title">お席のご案内</h2>
+        <div class="seat-options">
+          <article>
+            <h3>
+              <a class="photo counter-seat" href="assets/counter.webp" aria-label="カウンター席の写真を拡大">
+                <img src="assets/counter.webp" width="1108" height="1477" alt="青い照明と黒い椅子が並ぶ木のカウンター">
+                <span>カウンター席</span>
+              </a>
+            </h3>
+            <div class="seat-detail">
+              <p>おひとりでも気軽に座れる木のカウンター。</p>
+              <a href="#reservation" class="button button-line" data-seat="カウンター席" aria-label="カウンター席を希望する">この席を希望</a>
+            </div>
+          </article>
+          <article>
+            <h3>
+              <a class="photo box-seat" href="assets/box.webp" aria-label="BOX席の写真を拡大">
+                <img src="assets/box.webp" width="1108" height="1477" alt="テーブルを囲む黒いソファのBOX席">
+                <span>BOX席</span>
+              </a>
+            </h3>
+            <div class="seat-detail">
+              <p>仲間とテーブルを囲めるソファ席。</p>
+              <a href="#reservation" class="button button-line" data-seat="BOX席" aria-label="BOX席を希望する">この席を希望</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" aria-labelledby="about-title">
+        <div class="venue-photos">
+          <a class="photo" href="assets/bottles.webp" aria-label="ボトル棚の写真を拡大">
+            <img src="assets/bottles.webp" width="1108" height="1477" loading="lazy" alt="カウンター越しのボトル棚とGenie’sの看板">
+            <span>ボトル棚</span>
+          </a>
+          <a class="photo" href="assets/karaoke-room.webp" aria-label="カラオケの写真を拡大">
+            <img src="assets/karaoke-room.webp" width="1108" height="1477" loading="lazy" alt="カラオケモニターとDAMスピーカーのある席">
+            <span>カラオケ</span>
+          </a>
+        </div>
+        <div class="about-copy">
+          <h2 id="about-title">カラオケ・料金</h2>
+          <dl class="info-list">
+            <div><dt>カラオケ</dt><dd>DAM</dd></div>
+            <div><dt>料金</dt><dd>チャームチャージ制・飲み放題あり（120分〜）</dd></div>
+          </dl>
+          <p class="small-note">料金・飲み放題の詳細は店舗へお問い合わせください。</p>
+        </div>
+      </section>
+    </div>
 
     <section class="access-section" id="access" aria-labelledby="access-title">
       <div class="section wrap access-grid">
@@ -140,6 +162,13 @@
       <div class="reservation-panel">
         <form id="reservation-form" hidden>
           <div class="form-grid">
+            <label class="seat-choice">ご希望のお席（任意）
+              <select name="seat">
+                <option value="">指定なし</option>
+                <option>カウンター席</option>
+                <option>BOX席</option>
+              </select>
+            </label>
             <label>来店希望日<input type="date" name="date" required aria-describedby="date-note"></label>
             <label>希望時間<select name="time" required>
               <option value="">時間を選択</option>
