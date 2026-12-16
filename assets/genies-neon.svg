@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 106" fill="none">
+  <title>Genie’s</title>
+  <defs>
+    <filter id="aura" x="-25%" y="-65%" width="150%" height="230%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <g id="letters" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-6 124 53)">
+      <path d="M61 33C78 12 59 5 38 19C16 34 3 65 21 63C35 61 53 46 62 37C56 56 34 99 18 90C8 84 37 69 55 62Q70 56 82 49C101 34 86 29 76 40C65 53 71 70 98 45L106 34L97 57C108 40 127 24 120 42C114 57 119 65 141 36L135 50Q130 64 154 48C176 34 160 24 149 42C139 63 168 59 180 41"/>
+      <path d="M146 25l1-2M186 17q1 6-6 12M213 32C214 25 190 32 198 41L204 46C216 57 180 62 187 48L201 35"/>
+    </g>
+    <path id="tail" d="M60 91Q134 60 211 63" stroke-linecap="round"/>
+    <path id="star" d="M222 4Q223 17 235 18Q223 19 222 33Q221 19 209 18Q221 17 222 4Z"/>
+  </defs>
+  <use href="#letters" stroke="#ff0095" stroke-width="10" filter="url(#aura)"/>
+  <use href="#letters" stroke="#ff209a" stroke-width="6.5"/>
+  <use href="#letters" stroke="#fff2fb" stroke-width="3.5"/>
+  <use href="#tail" stroke="#009fff" stroke-width="9" filter="url(#aura)"/>
+  <use href="#tail" stroke="#01cdff" stroke-width="5.5"/>
+  <use href="#tail" stroke="#dbffff" stroke-width="2.5"/>
+  <use href="#star" fill="#ffab13" filter="url(#aura)"/>
+  <use href="#star" fill="#fff278"/>
+</svg>
