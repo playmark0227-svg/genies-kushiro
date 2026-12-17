@@ -17,8 +17,8 @@
   <meta property="og:image:alt" content="釧路・Genie’sのカウンターとネオンサインのイメージ">
   <title>genie’s（ジーニーズ）｜釧路・栄町のミックスバー</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=neon1">
-  <link rel="stylesheet" href="styles.css?v=neon2">
-  <script defer src="photos.js"></script>
+  <link rel="stylesheet" href="styles.css?v=menu1">
+  <script defer src="photos.js?v=menu1"></script>
   <script defer src="reservation.js?v=20261216b"></script>
 </head>
 <body id="top">
@@ -27,7 +27,8 @@
     <div class="wrap header-inner">
       <a class="wordmark" href="#top" aria-label="Genie’s トップ"><img src="assets/genies-neon.svg?v=neon1" alt="Genie’s" width="248" height="106"><span class="brand-sub" lang="en">KUSHIRO</span></a>
       <nav class="site-nav" aria-label="メインナビゲーション">
-        <a href="#seats">お席のご案内</a>
+        <a href="#seats">お席<span>のご案内</span></a>
+        <a href="#menu">料金</a>
         <a href="#access">アクセス</a>
         <a class="header-phone" href="tel:08089580707">080-8958-0707</a>
         <a class="header-book" href="#reservation">ご予約</a>
@@ -99,9 +100,6 @@
             </div>
           </article>
         </div>
-      </section>
-
-      <section class="about" aria-labelledby="about-title">
         <div class="venue-photos">
           <a class="photo" href="assets/bottles.webp?v=neon1" aria-label="ボトル棚の写真を拡大">
             <img src="assets/bottles.webp?v=neon1" width="1086" height="1448" loading="lazy" alt="ボトル棚とGenie’sのネオン看板のイメージ">
@@ -112,13 +110,59 @@
             <span>カラオケ</span>
           </a>
         </div>
-        <div class="about-copy">
-          <h2 id="about-title">カラオケ・料金</h2>
-          <dl class="info-list">
-            <div><dt>カラオケ</dt><dd>DAM</dd></div>
-            <div><dt>料金</dt><dd>チャームチャージ制・飲み放題あり（120分〜）</dd></div>
-          </dl>
-          <p class="small-note">料金・飲み放題の詳細は店舗へお問い合わせください。</p>
+      </section>
+
+      <section id="menu" aria-labelledby="menu-title">
+        <p class="section-label" lang="en">MENU</p>
+        <h2 id="menu-title">料金・メニュー</h2>
+        <div class="menu-grid">
+          <div class="menu-prices">
+            <h3>通常料金</h3>
+            <dl class="price-list">
+              <div><dt>チャームチャージ</dt><dd>2,000円</dd></div>
+              <div><dt>ウィスキー</dt><dd>6,000円〜</dd></div>
+              <div><dt>焼酎</dt><dd>3,000円〜</dd></div>
+              <div><dt>ビール</dt><dd>600円</dd></div>
+              <div><dt>ワイン</dt><dd>3,000円〜</dd></div>
+              <div><dt>カクテル各種</dt><dd>600円〜</dd></div>
+              <div><dt>ソフトドリンク</dt><dd>600円</dd></div>
+              <div><dt>割物</dt><dd>1,000円</dd>
+                <dd class="mixers">緑茶・烏龍茶・ジャワティ・午後の紅茶・レモン・ライム・アセロラ</dd>
+              </div>
+              <div><dt>カラオケ（DAM）</dt><dd>1曲 200円</dd></div>
+            </dl>
+          </div>
+          <div class="menu-plan">
+            <div class="plan-line">
+              <h3>飲み放題</h3>
+              <strong>3,000円</strong>
+            </div>
+            <p class="plan-terms">3名様以上<span>120分</span></p>
+            <p>カラオケ・キャストドリンク込み</p>
+            <details class="drink-details">
+              <summary>飲み放題のドリンク一覧</summary>
+              <dl>
+                <dt>オリジナル</dt>
+                <dd>ジーニーズブルー、マジックランプ、ジーニーズサンセット</dd>
+                <dt>お酒</dt>
+                <dd>ウイスキー、焼酎（むぎ・いも）、ビール</dd>
+                <dt>カクテル・サワー</dt>
+                <dd>カシスソーダ、カシスオレンジ、カンパリオレンジ、カンパリソーダ、オレンジブロッサム、ピーチツリー、ファジーネーブル、テキーラサンライズ、ジン・トニック、ジン・ライム、シャンディーガフ、カルーアミルク、ベイリーズミルク、クーニャン、チャイナブルー、レモンサワー、男梅サワー、レッドアイなど</dd>
+                <dt>ソフトドリンク</dt>
+                <dd>コーラ、ジンジャエール、オレンジジュース、グレープフルーツ、カルピス、コーヒー、ウーロン茶、緑茶</dd>
+              </dl>
+            </details>
+          </div>
+          <div class="menu-images">
+            <a class="photo menu-shot" href="assets/price-menu.webp" aria-label="料金表を拡大" data-note="料金表は明るさとイラストを調整しています">
+              <img src="assets/price-menu.webp" width="1087" height="1447" loading="lazy" alt="チャームチャージ、ドリンク、カラオケ、飲み放題の料金表">
+              <span>料金表</span>
+            </a>
+            <a class="photo menu-shot" href="assets/drink-menu.webp" aria-label="飲み放題メニューを拡大" data-note="">
+              <img src="assets/drink-menu.webp" width="1108" height="1477" loading="lazy" alt="店内の青い飲み放題メニュー">
+              <span>飲み放題メニュー</span>
+            </a>
+          </div>
         </div>
       </section>
     </div>
@@ -128,7 +172,7 @@
         <div class="access-copy">
           <p class="section-label" lang="en">ACCESS</p>
           <h2 id="access-title">店舗情報・アクセス</h2>
-          <p class="directions">ビルの3階、青い看板と黒い扉が目印です。</p>
+          <p class="directions">第17エーワンビルの3階へ。<br>青い看板と黒い扉が目印です。</p>
           <dl class="info-list address-list">
             <div><dt>店名</dt><dd>genie’s（ジーニーズ）</dd></div>
             <div><dt>住所</dt><dd>北海道釧路市栄町3丁目5番地<br>第17エーワンビル<span class="floor">3F</span></dd></div>
@@ -140,10 +184,17 @@
             <a class="text-link" href="https://www.instagram.com/genies0615/" target="_blank" rel="noopener noreferrer">Instagram</a>
           </div>
         </div>
-        <a class="photo entrance" href="assets/entrance.webp?v=neon1" aria-label="お店の入口の写真を拡大">
-          <img src="assets/entrance.webp?v=neon1" width="1087" height="1447" loading="lazy" alt="3階の黒い扉と、青い看板・マットのデザインイメージ">
-          <span>入口（イメージ）</span>
-        </a>
+        <div class="entry-photos">
+          <a class="photo building" href="assets/lamp-front.webp" aria-label="ビル入口の看板イメージを拡大" data-note="1階入口上のランプはAIによる看板イメージです">
+            <img src="assets/lamp-front.webp" width="1087" height="1447" loading="lazy" alt="第17エーワンビル1階の入口上に金色のランプを付けたイメージ">
+            <span>1F ビル入口</span>
+          </a>
+          <a class="photo entrance" href="assets/entrance.webp?v=neon1" aria-label="お店の入口の写真を拡大">
+            <img src="assets/entrance.webp?v=neon1" width="1087" height="1447" loading="lazy" alt="3階の黒い扉と、青い看板・マットのデザインイメージ">
+            <span>3F 店舗入口</span>
+          </a>
+          <p class="small-note">ランプなどの看板はAIによるイメージです。</p>
+        </div>
         <div class="access-art">
           <a href="https://www.google.com/maps/search/?api=1&amp;query=42.9836312%2C144.3873475" target="_blank" rel="noopener noreferrer" aria-label="genie’s の場所をGoogleマップで開く">
             <img src="assets/access-map.svg?v=neon1" width="640" height="400" loading="lazy" alt="釧路市栄町3丁目、genie’s 周辺の案内図">
@@ -224,7 +275,8 @@
       <form method="dialog"><button autofocus>閉じる</button></form>
     </div>
     <img alt="" width="1087" height="1447">
-    <p class="viewer-note">看板・装飾はAIによるイメージです</p>
+    <p class="viewer-note"></p>
+    <a class="viewer-original text-link" target="_blank" rel="noopener" hidden>大きな画像で見る ↗</a>
     <div class="viewer-bar">
       <button type="button" data-step="-1">前の写真</button>
       <button type="button" data-step="1">次の写真</button>

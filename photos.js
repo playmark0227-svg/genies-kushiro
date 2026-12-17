@@ -5,14 +5,20 @@
   const links = [...document.querySelectorAll('a.photo')];
   const image = viewer.querySelector('img');
   const title = viewer.querySelector('#photo-title');
+  const note = viewer.querySelector('.viewer-note');
+  const fullSize = viewer.querySelector('.viewer-original');
   let current = 0;
 
   function showPhoto(index) {
     current = (index + links.length) % links.length;
     const link = links[current];
     image.alt = link.querySelector('img').alt;
+    image.classList.toggle('menu-sheet', link.classList.contains('menu-shot'));
     image.src = link.href;
     title.textContent = link.querySelector('span').textContent;
+    note.textContent = link.dataset.note ?? '看板・装飾はAIによるイメージです';
+    fullSize.hidden = !link.classList.contains('menu-shot');
+    fullSize.href = link.href;
   }
 
   links.forEach((link, index) => {
